@@ -8,3 +8,6 @@
 # Permitir gitignore
 !.gitignore
 
+# Permitir SQL
+!*.sql
+
