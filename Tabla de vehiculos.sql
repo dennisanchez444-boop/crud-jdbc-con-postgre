@@ -11,5 +11,8 @@ CREATE TABLE vehiculos(
     color VARCHAR(30),
     disponible BOOLEAN NOT NULL
 );
-
+--Tabla modificada
+ALTER TABLE vehiculos
+ADD kilometraje INT;
+--Select
 SELECT * FROM vehiculos;

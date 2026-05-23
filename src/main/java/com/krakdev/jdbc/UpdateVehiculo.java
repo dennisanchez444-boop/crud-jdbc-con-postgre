@@ -13,7 +13,7 @@ public class UpdateVehiculo {
 		
 		String sql = """
 				UPDATE vehiculos 
-				SET precio = ?, disponible = ? 
+				SET precio = ?, disponible = ? , kilometraje = ?
 				WHERE placa = ?
 				""";
 
@@ -24,7 +24,8 @@ public class UpdateVehiculo {
 			
 			ps.setDouble(1, 17200.00);
 			ps.setBoolean(2, false); 
-			ps.setString(3, "PBX-3242");
+			ps.setInt(3, 10000);
+			ps.setString(4, "PBX-3242");
 
 			int filasAfectadas = ps.executeUpdate();
 			

@@ -18,8 +18,8 @@ public class InsertVehiculo {
 
 		String sql = """
 				INSERT INTO vehiculos
-				(placa, marca, modelo, anio, precio, color, disponible)
-				VALUES (?, ?, ?, ?, ?, ?, ?)
+				(placa, marca, modelo, anio, precio, color, disponible, kilometraje)
+				VALUES (?, ?, ?, ?, ?, ?, ?, ?)
 				""";
 
 		try {
@@ -35,6 +35,7 @@ public class InsertVehiculo {
 			ps.setDouble(5, 18500.00);
 			ps.setString(6, "Rojo");
 			ps.setBoolean(7, true);
+			ps.setInt(8,20000);
 
 			int filas = ps.executeUpdate();
 
