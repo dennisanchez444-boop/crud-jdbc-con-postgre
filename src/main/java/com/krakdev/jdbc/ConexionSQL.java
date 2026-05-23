@@ -10,7 +10,7 @@ import org.apache.logging.log4j.Logger;
 public class ConexionSQL {
 
 	private static final Logger log = LogManager.getLogger(ConexionSQL.class);
-	
+
 	private static final String URL = "jdbc:postgresql://localhost:5432/tallerjdbc";
 	private static final String USER = "postgres";
 	private static final String PASSWORD = "sxnchz76#";
